@@ -56,7 +56,7 @@ in Synapse's list.
 ## Changelog
 
 ### All classes
-- **2026-12-14:** Druid, Hunter, Mage, Priest, Rogue, Shaman, Warlock and Warrior published (Druid played 1-60; the other 6 besides Shaman untested).
+- **2026-12-14:** Druid, Hunter, Mage, Priest, Rogue, Shaman, Warlock and Warrior published (Druid played 1-60, Shaman in testing, the rest untested).
 
 ### Shaman
 - **2026-12-14:** The Fleeing Ghost Wolf only goes with a mob on you, and never while you're in a quest disguise
