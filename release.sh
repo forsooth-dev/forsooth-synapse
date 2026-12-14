@@ -9,7 +9,7 @@
 set -euo pipefail
 
 SYN="${SYNAPSE_DIR:-/c/Users/egrie/Downloads/v1acY5EgqK/372aaee9bc67cf1444442f0b/scripts_data/scripts/synapse}"
-CLASSES="${CLASSES:-Paladin}"
+CLASSES="${CLASSES:-Paladin Shaman Druid Hunter Mage Priest Rogue Warlock Warrior}"
 LISTS="combat preparation fleeing"
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 GH="${GH:-gh}"
