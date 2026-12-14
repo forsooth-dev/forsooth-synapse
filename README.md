@@ -14,7 +14,7 @@ These links always give you the latest version.
 
 | Class | Specs | Tested in game? | |
 |---|---|---|---|
-| Paladin | Ret / Prot / Holy | Yes, to 57 | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Paladin.zip) |
+| Paladin | Ret / Prot / Holy | Yes, 1-60 | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Paladin.zip) |
 | Druid | Feral / Balance / Resto | Yes, 1-60 | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Druid.zip) |
 | Shaman | Enh / Ele / Resto | In progress | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Shaman.zip) |
 | Hunter | BM / MM / Survival | Not yet | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Hunter.zip) |
