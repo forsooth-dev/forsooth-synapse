@@ -1,70 +1,76 @@
 # Forsooth rotations for Synapse
 
-Combat, Preparation and Fleeing rotations for the Synapse levelling bot on Forever. They play solo
-levelling from level 1 to 60, using whatever spells you have learned so far. Each class reads your talents to
-pick its spec.
+My combat / preparation / fleeing rotations for Synapse on Forever, for solo levelling 1-60. They use
+whatever you've learned so far and pick your spec from your talents.
 
-> **⚠️ Untested** means the rotation is built and passes its offline tests (70 to 130 scenario checks per class),
-> but nobody has played it in game yet. Expect rough edges, and please
-> [report what you see](https://github.com/forsooth-dev/forsooth-synapse/issues): your class and level, what it
-> did, and what you expected it to do.
+Paladin and Druid have been levelled with these. Shaman is being levelled now (around 30). The rest
+haven't been played yet. They pass my offline tests, but that's not the same as playing them, so if
+something looks off, [open an issue](https://github.com/forsooth-dev/forsooth-synapse/issues) with your
+class, level and what it did.
 
-| Class | Specs | Status | Download (always the latest build) |
+## Download
+
+These links always give you the latest version.
+
+| Class | Specs | Tested in game? | |
 |---|---|---|---|
-| Paladin | Retribution / Protection / Holy | ✅ Played live (to 57) | [Forsooth_Paladin.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Paladin.zip) |
-| Shaman | Enhancement / Elemental / Restoration | 🧪 In testing (levelling now, ~30) | [Forsooth_Shaman.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Shaman.zip) |
-| Druid | Feral / Balance / Restoration | ✅ Played live (1-60) | [Forsooth_Druid.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Druid.zip) |
-| Hunter | Beast Mastery / Marksmanship / Survival | ⚠️ Untested | [Forsooth_Hunter.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Hunter.zip) |
-| Mage | Frost / Fire / Arcane | ⚠️ Untested | [Forsooth_Mage.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Mage.zip) |
-| Priest | Shadow / Discipline / Holy | ⚠️ Untested | [Forsooth_Priest.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Priest.zip) |
-| Rogue | Combat / Assassination / Subtlety | ⚠️ Untested | [Forsooth_Rogue.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Rogue.zip) |
-| Warlock | Affliction / Demonology / Destruction | ⚠️ Untested | [Forsooth_Warlock.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Warlock.zip) |
-| Warrior | Arms / Fury / Protection | ⚠️ Untested | [Forsooth_Warrior.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Warrior.zip) |
-| **All 9 classes** | | | [Forsooth_All.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_All.zip) |
+| Paladin | Ret / Prot / Holy | Yes, to 57 | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Paladin.zip) |
+| Druid | Feral / Balance / Resto | Yes, 1-60 | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Druid.zip) |
+| Shaman | Enh / Ele / Resto | In progress | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Shaman.zip) |
+| Hunter | BM / MM / Survival | Not yet | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Hunter.zip) |
+| Mage | Frost / Fire / Arcane | Not yet | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Mage.zip) |
+| Priest | Shadow / Disc / Holy | Not yet | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Priest.zip) |
+| Rogue | Combat / Assassination / Sub | Not yet | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Rogue.zip) |
+| Warlock | Affliction / Demo / Destro | Not yet | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Warlock.zip) |
+| Warrior | Arms / Fury / Prot | Not yet | [zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Warrior.zip) |
 
-Older builds are on the [Releases](https://github.com/forsooth-dev/forsooth-synapse/releases) page. To get
-told about new builds, click **Watch → Custom → Releases** at the top of this page.
+Or grab [all of them in one zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_All.zip).
+
+If you want a ping when I update, use Watch > Custom > Releases. Old versions are under
+[Releases](https://github.com/forsooth-dev/forsooth-synapse/releases).
 
 ## Install
 
-1. Download the zip for your class, or the All zip for every class.
-2. Extract it into `scripts_data/scripts/synapse/`. The zip already holds the `rotations/…/forever/<Class>/`
-   folders, so it puts `Forsooth.lua` in the right place for each list.
-3. In Synapse, choose **Forsooth** as the rotation for Combat, Preparation and Fleeing.
-4. **After updating, reload the rotation in Synapse.** Each character keeps its own copy of the entries,
-   so it keeps running the old build until you do.
+Extract the zip into `scripts_data/scripts/synapse/`. The folders are already laid out right, so the
+files land in `rotations/<list>/forever/<Class>/Forsooth.lua`. Then pick Forsooth for Combat,
+Preparation and Fleeing in Synapse.
 
-Synapse's own `Default` rotations are left alone. Travel (mounts, Ghost Wolf, travel forms), potions,
-bandages, food and drink are Synapse's own settings; the rotations don't touch them.
+When you update, reload the rotation in Synapse. Each character keeps its own copy, so it'll keep
+running the old version until you do.
+
+Synapse's Default rotations aren't touched. Travel (mounts, Ghost Wolf, travel form), potions,
+bandages and eating/drinking are still Synapse's own settings.
 
 ## Known issues
-- **Shaman, quest disguises:** with Synapse's Ghost Wolf travel option on, Synapse casts Ghost Wolf while
-  you're disguised (e.g. Dartol's Rod of Transformation), which clears the disguise. This is Synapse's travel,
-  not the rotation: untick Ghost Wolf travel for that quest.
+
+- Shaman: if you have Ghost Wolf turned on for travel in Synapse, Synapse will wolf out of quest
+  disguises like Dartol's Rod and you can't turn the quest in. That's Synapse's travel, not the
+  rotation. Turn Ghost Wolf travel off for that quest.
 
 ## Options
 
-The rotations can't read settings, so you turn an option on or off by ticking or unticking its entry
-in Synapse's list.
+Synapse boxes can't read settings, so options are just entries you tick or untick in the list.
 
-**Paladin**
-- **Devotion Aura switch:** below 60% HP in combat, Retribution Aura is swapped for Devotion Aura and
-  kept until combat ends. To always keep Retribution, untick *Devotion Aura*.
-- **Sustain seals:** *Seal of Light* and *Seal of Wisdom* with Judgement. With both ticked, Wisdom goes
-  when your mana % is below your health %; otherwise Light goes.
+Paladin:
+- Devotion Aura: drops below 60% HP in combat, it swaps Retribution Aura for Devotion until the fight
+  ends. Untick Devotion Aura if you always want Ret.
+- Seal of Light / Seal of Wisdom: with both ticked it uses Wisdom when your mana is lower than your
+  health, Light otherwise.
 
-## Changelog
+## Changes
 
-### All classes
-- **2026-12-14:** Druid, Hunter, Mage, Priest, Rogue, Shaman, Warlock and Warrior published (Druid played 1-60, Shaman in testing, the rest untested).
+**Dec 14**
+- Put up all 9 classes.
+- Shaman: fleeing Ghost Wolf only goes off when something's actually on you, and not while you're
+  in a quest disguise.
 
-### Shaman
-- **2026-12-14:** The Fleeing Ghost Wolf only goes with a mob on you, and never while you're in a quest disguise
-  (Furbolg Form).
+**Dec 12**
+- Paladin: Devotion Aura swap at 60% HP.
 
-### Paladin
-- **2026-12-12:** Devotion Aura switch below 60% HP.
-- **2026-12-09:** Divine Shield is the first emergency button (Divine Protection only if Shield isn't
-  learned). Pack and heal checks now count casters as well as melee. Sustain seals are on by default.
-  Prot uses Holy Shield.
-- **2026-12-08:** First release.
+**Dec 9**
+- Paladin: Divine Shield is now the first panic button (Divine Protection if you don't have Shield
+  yet). It counts casters on you now, not just melee, when deciding to bubble or heal. Light/Wisdom
+  seals on by default. Prot uses Holy Shield.
+
+**Dec 8**
+- First version (Paladin).
