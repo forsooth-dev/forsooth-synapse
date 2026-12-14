@@ -46,7 +46,7 @@ case "${1:-}" in
     sync; zipall
     tag="$(date +%Y.%m.%d)"; n=1
     while git -C "$ROOT" rev-parse -q --verify "refs/tags/$tag" >/dev/null; do n=$((n+1)); tag="$(date +%Y.%m.%d).$n"; done
-    git -C "$ROOT" add -A -- . ':!dist'
+    git -C "$ROOT" add -A
     git -C "$ROOT" diff --cached --quiet || git -C "$ROOT" commit -q -m "Release $tag" -m "$notes"
     git -C "$ROOT" tag "$tag"
     git -C "$ROOT" push -q origin main "$tag"
