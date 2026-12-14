@@ -13,7 +13,7 @@ pick its spec.
 |---|---|---|---|
 | Paladin | Retribution / Protection / Holy | ✅ Played live (to 57) | [Forsooth_Paladin.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Paladin.zip) |
 | Shaman | Enhancement / Elemental / Restoration | 🧪 In testing (levelling now, ~30) | [Forsooth_Shaman.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Shaman.zip) |
-| Druid | Feral / Balance / Restoration | ⚠️ Untested | [Forsooth_Druid.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Druid.zip) |
+| Druid | Feral / Balance / Restoration | ✅ Played live (1-60) | [Forsooth_Druid.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Druid.zip) |
 | Hunter | Beast Mastery / Marksmanship / Survival | ⚠️ Untested | [Forsooth_Hunter.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Hunter.zip) |
 | Mage | Frost / Fire / Arcane | ⚠️ Untested | [Forsooth_Mage.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Mage.zip) |
 | Priest | Shadow / Discipline / Holy | ⚠️ Untested | [Forsooth_Priest.zip](https://github.com/forsooth-dev/forsooth-synapse/releases/latest/download/Forsooth_Priest.zip) |
@@ -56,7 +56,7 @@ in Synapse's list.
 ## Changelog
 
 ### All classes
-- **2026-12-14:** Druid, Hunter, Mage, Priest, Rogue, Shaman, Warlock and Warrior published (untested).
+- **2026-12-14:** Druid, Hunter, Mage, Priest, Rogue, Shaman, Warlock and Warrior published (Druid played 1-60; the other 6 besides Shaman untested).
 
 ### Shaman
 - **2026-12-14:** The Fleeing Ghost Wolf only goes with a mob on you, and never while you're in a quest disguise
