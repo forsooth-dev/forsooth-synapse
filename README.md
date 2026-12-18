@@ -59,6 +59,14 @@ Paladin:
 
 ## Changes
 
+**Dec 18**
+- Mage: melee auto-attack when you have no wand (but not on a frozen target). Adds Fire Ward,
+  Frost Ward and Cone of Cold, and more spells now look at your health.
+- Priest: melee auto-attack only when the target is in range and not running. Smite and Mind Flay
+  wait for their cooldowns instead of holding up the rotation.
+- Warlock: melee auto-attack when you have no wand (not on fleeing targets). Searing Pain and
+  Immolate wait for their cooldowns, and Shoot is reordered.
+
 **Dec 14**
 - Put up all 9 classes.
 - Shaman: fleeing Ghost Wolf only goes off when something's actually on you, and not while you're

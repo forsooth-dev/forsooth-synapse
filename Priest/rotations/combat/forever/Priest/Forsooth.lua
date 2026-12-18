@@ -31,7 +31,7 @@ return {
       ["facing"] = 1,
       ["los"] = 1,
     },
-    ["lua"] = [[return not sn.IsAutoAttacking() and not sn.HasWandEquipped()]],
+    ["lua"] = [[if sn.IsAutoAttacking() or sn.HasWandEquipped() == true or sn.IsUnitFleeing("target") == true then return false end return sn.UnitExists("target") and sn.IsAlive("target") and sn.IsWithinDistance("player", "target", 5) == true]],
   },
   [2] = {
     ["spell"] = {
@@ -1171,7 +1171,7 @@ return {
       ["facing"] = 1,
       ["los"] = 1,
     },
-    ["lua"] = [[local mana = sn.GetMana("player") or 100 local has_target = sn.UnitExists("target") and sn.IsAlive("target") and sn.IsAttackable("target") local thp = has_target and (sn.GetHealth("target") or 100) or 0 local ttd = has_target and sn.GetTimeToDie("target") or 0 local in_melee = has_target and sn.IsWithinDistance("player", "target", 5) == true local on_us = has_target and sn.UnitIsUnit("targettarget", "player") == true local in_form = sn.HasBuff("player", 15473) or (sn.GetShapeshiftForm() or 0) ~= 0 local wand = sn.HasWandEquipped() == true and sn.IsSpellKnown(5019) == true local spend_line = 15 if wand then spend_line = in_form and 25 or 50 end local spend = mana >= spend_line return has_target and spend and ttd >= 1]],
+    ["lua"] = [[local function locked(id) local _, left = sn.GetSpellCooldown(id) return (left or 0) > 1.5 end local mana = sn.GetMana("player") or 100 local has_target = sn.UnitExists("target") and sn.IsAlive("target") and sn.IsAttackable("target") local thp = has_target and (sn.GetHealth("target") or 100) or 0 local ttd = has_target and sn.GetTimeToDie("target") or 0 local in_melee = has_target and sn.IsWithinDistance("player", "target", 5) == true local on_us = has_target and sn.UnitIsUnit("targettarget", "player") == true local in_form = sn.HasBuff("player", 15473) or (sn.GetShapeshiftForm() or 0) ~= 0 local wand = sn.HasWandEquipped() == true and sn.IsSpellKnown(5019) == true local spend_line = 15 if wand then spend_line = in_form and 25 or 50 end local spend = mana >= spend_line return has_target and spend and ttd >= 1 and not locked(15407)]],
   },
   [40] = {
     ["spell"] = {
@@ -1205,7 +1205,7 @@ return {
       ["facing"] = 1,
       ["los"] = 1,
     },
-    ["lua"] = [[local mana = sn.GetMana("player") or 100 local has_target = sn.UnitExists("target") and sn.IsAlive("target") and sn.IsAttackable("target") local thp = has_target and (sn.GetHealth("target") or 100) or 0 local ttd = has_target and sn.GetTimeToDie("target") or 0 local in_melee = has_target and sn.IsWithinDistance("player", "target", 5) == true local on_us = has_target and sn.UnitIsUnit("targettarget", "player") == true local in_form = sn.HasBuff("player", 15473) or (sn.GetShapeshiftForm() or 0) ~= 0 local wand = sn.HasWandEquipped() == true and sn.IsSpellKnown(5019) == true local spend_line = 15 if wand then spend_line = in_form and 25 or 50 end local spend = mana >= spend_line if not has_target or in_form or ttd < 2 or sn.IsSpellKnown(15407) == true then return false end return spend]],
+    ["lua"] = [[local function locked(id) local _, left = sn.GetSpellCooldown(id) return (left or 0) > 1.5 end local mana = sn.GetMana("player") or 100 local has_target = sn.UnitExists("target") and sn.IsAlive("target") and sn.IsAttackable("target") local thp = has_target and (sn.GetHealth("target") or 100) or 0 local ttd = has_target and sn.GetTimeToDie("target") or 0 local in_melee = has_target and sn.IsWithinDistance("player", "target", 5) == true local on_us = has_target and sn.UnitIsUnit("targettarget", "player") == true local in_form = sn.HasBuff("player", 15473) or (sn.GetShapeshiftForm() or 0) ~= 0 local wand = sn.HasWandEquipped() == true and sn.IsSpellKnown(5019) == true local spend_line = 15 if wand then spend_line = in_form and 25 or 50 end local spend = mana >= spend_line if not has_target or in_form or ttd < 2 or locked(585) then return false end if sn.IsSpellKnown(15407) == true and not locked(15407) then return false end return spend]],
   },
   [41] = {
     ["spell"] = {
